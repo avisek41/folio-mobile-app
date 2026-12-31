@@ -1,6 +1,6 @@
-# Folio — Expo client for the Markdown Blog API
+# Folio — Expo client for the publishing API
 
-Presentation-ready Expo (React Native + TypeScript) app for the NestJS Markdown Blog & Publishing API.
+Presentation-ready Expo (React Native + TypeScript) app for Folio, a stories and publishing platform. The NestJS API handles authentication, stories, tags, comments, likes, and bookmarks.
 
 This project lives in its own folder at `Documents/practice-mobile`. The API stays in `Documents/practice-backend`.
 
